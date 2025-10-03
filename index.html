@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecmors Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* Set your uploaded background image */
+      background: url('96ed9a9d-cdfa-410f-8695-825e317e7c75.png') no-repeat center center/cover;
+    }
+
+    .login-container {
+      background: rgba(255, 255, 255, 0.92);
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+      width: 360px;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .login-container h2 {
+      margin-bottom: 30px;
+      color: #222;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .input-group img {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      width: 28px;
+      height: 28px;
+      opacity: 0.9;
+    }
+
+    .login-container input[type="text"],
+    .login-container input[type="password"] {
+      width: 100%;
+      padding: 12px 12px 12px 50px;
+      border-radius: 12px;
+      border: 1px solid #ccc;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .login-container input[type="text"]:focus,
+    .login-container input[type="password"]:focus {
+      border-color: #00aaff;
+      box-shadow: 0 0 8px rgba(0, 170, 255, 0.5);
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 12px;
+      background: #00aaff;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .login-container button:hover {
+      background: #0088cc;
+    }
+
+    .login-container .forgot {
+      display: block;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #555;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .login-container .forgot:hover {
+      color: #00aaff;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login to Ecmors</h2>
+    <form>
+      <div class="input-group">
+        <!-- Penguin icon for username -->
+        <img src="0fadd7dc-796b-417b-b8a6-54fb9fae16ba.png" alt="username penguin">
+        <input type="text" placeholder="Username" required>
+      </div>
+      <div class="input-group">
+        <!-- Password icon -->
+        <img src="file_000000003b4c61f5926a10539955090d" alt="password penguin">
+        <input type="password" placeholder="Password" required>
+      </div>
+      <button type="submit">Login</button>
+      <a href="#" class="forgot">Forgot Password?</a>
+    </form>
+  </div>
+</body>
+</html>
